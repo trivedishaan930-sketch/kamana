@@ -1,7 +1,7 @@
 # Kamna weekly scorecard
 
-Generated (UTC): 2026-11-30T11:31:46.314146+00:00
-Window (UTC): 2026-11-23T11:31:46.314146+00:00 through 2026-11-30T11:31:46.314146+00:00 (rolling seven days)
+Generated (UTC): 2026-12-07T11:29:49.629471+00:00
+Window (UTC): 2026-11-30T11:29:49.629471+00:00 through 2026-12-07T11:29:49.629471+00:00 (rolling seven days)
 TARGETS status: not recorded
 Targets in this report are observations or proposals only; this Action never approves or changes a target.
 18+ collection and monetization: OFF.
@@ -32,7 +32,7 @@ No earning feature is enabled; each step still needs current provider-policy che
 |---|---|
 | New-agent resume time | not measured — no consistent resume-start and first-action timestamps |
 | Truly independent review share | not measured — complete task/reviewer/account linkage is not yet consistent |
-| CI green rate | 1/1 successful scored runs (100.0%; observed, no target set); completion-time proxy=updated_at; scanned=261 runs; skipped=0, cancelled=0 |
+| CI green rate | 1/1 successful scored runs (100.0%; observed, no target set); completion-time proxy=updated_at; scanned=264 runs; skipped=0, cancelled=0 |
 | Repeated error types | not measured — error causes are free text without a normalized type taxonomy |
 | Stale-lock takeovers | 0 explicitly documented in the seven-day window; count only, not a target |
 | Tasks per session | not measured — the Session trailer is an account/tool label, not a unique session ID |
